@@ -1,9 +1,9 @@
 cask "eminzo" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.3"
-  sha256 arm:   "1b0c936d5c14f765c7d1f7ef8eacba663c779aca144feaec831488e5818f1e82",
-         intel: "61227cd22ea82c1afb8323528a25124346e4828e145749812d472c86b10bccc7"
+  version "0.3.0"
+  sha256 arm:   "d14828772252f0b7f71116bddd73077443366fde2c0be400adbfbdc1b12bd715",
+         intel: "982b648816c70515b94be604c730b40c40cc4a4fe152915969413c055197fb17"
 
   url "https://github.com/bqsistemas/eminzo-ai-factory/releases/download/desktop-v#{version}/Eminzo-mac-#{arch}.dmg"
   name "Eminzo"
